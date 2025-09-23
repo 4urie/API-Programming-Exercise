@@ -20,7 +20,7 @@ A simple Django REST API for managing books using Django REST Framework.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/4urie/API.git
+git clone https://github.com/4urie/API-Programming-Exercise
 cd API
 ```
 
